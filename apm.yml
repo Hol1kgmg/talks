@@ -1,6 +1,7 @@
 name: project
 version: 0.0.0
-targets: [agent-skills, claude]
+# claude target は使わない（adr/from-template/0011）
+targets: [agent-skills, antigravity]
 dependencies:
   apm:
     # テンプレート管理（派生先は末尾の区画を編集）。Dependabot は ref 付きの直接の依存しか更新しない（adr/from-template/0009）
@@ -27,7 +28,6 @@ dependencies:
     - Hol1kgmg/skills/skills/japanese-tech-writing#main
     # 必要なリポジトリで末尾に足す: Hol1kgmg/skills/skills/speckit-explain#main
 
-    - Hol1kgmg/rules/rules/orca-worktree.instructions.md#main
     # 必要なリポジトリで末尾に足す: Hol1kgmg/rules/rules/code-comment.instructions.md#main など
 
     - ./packages/template
